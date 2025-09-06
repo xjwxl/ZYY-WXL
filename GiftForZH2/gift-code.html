@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>礼物</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>ZYY和WXL的小窝</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="text-space.html">共享文字空间</a></li>
+                <li><a href="adventure-game.html">亲爱的小宝，一周年快乐！</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <h2>最终谜题</h2>
+        <p>谜题：我们刚在一起时候的年份乘以刚在一起时候的月份再乘以刚在一起的日份。结果会得到一个6位数。这6位数的含义是：每一位数是suki日记中今年1-6月对应月份中的日子。通过查找对应日子的日记，在日记的最后有数字。组合起来就是密码？</p>
+        <input type="text" id="puzzle-answer" placeholder="请输入答案">
+        <button id="check-answer-button">提交答案</button>
+        <p id="puzzle-result"></p>
+    </main>
+    <script>
+        const correctAnswer = 191220; // 替换为实际答案
+        const answerInput = document.getElementById('puzzle-answer');
+        const checkButton = document.getElementById('check-answer-button');
+        const resultElement = document.getElementById('puzzle-result');
+
+        checkButton.addEventListener('click', function () {
+            const userAnswer = parseInt(answerInput.value);
+            if (userAnswer === correctAnswer) {
+                resultElement.textContent = `恭喜你，答对啦！有一件礼物放会到你单位的一楼，嘿嘿，署名是田鸡娘娘，电话是15781839837.小宝这是属于我们的节日。`; // 替换为实际取件码
+            } else {
+                resultElement.textContent = "答错了哦，再想想呢。";
+            }
+        });
+    </script>
+</body>
+
+</html>
